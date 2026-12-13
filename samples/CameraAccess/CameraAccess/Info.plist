@@ -51,20 +51,19 @@
 		<string>$(DEVELOPMENT_TEAM)</string>
 	</dict>
 	<key>UIBackgroundModes</key>
-	<array>
-		<string>processing</string>
-		<string>bluetooth-central</string>
-		<string>audio</string>
-		<string>bluetooth-peripheral</string>
-	</array>
-	<key>NSBluetoothAlwaysUsageDescription</key>
-	<string>Needed to connect to Meta AI Glasses</string>
-	<key>NSLocalNetworkUsageDescription</key>
-	<string>This lets your phone find and connect to your glasses over Wi-Fi.</string>
-	<key>NSBonjourServices</key>
-	<array>
-		<string>_bonjour._tcp</string>
-	</array>
+<array>
+    <string>processing</string>
+    <string>bluetooth-central</string>
+    <string>audio</string>
+    <string>bluetooth-peripheral</string>
+    <string>external-accessory</string>
+</array>
+<key>UISupportedExternalAccessoryProtocols</key>
+<array>
+    <string>com.meta.ar.wearable</string>
+</array>
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Needed to connect to Meta AI Glasses</string>
 	<key>NSBluetoothPeripheralUsageDescription</key>
 	<string>Needed to connect to Meta AI Glasses</string>
 	<!-- End required section for Device Access Toolkit Apps -->
